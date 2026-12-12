@@ -1,7 +1,6 @@
 - 👋 Hi, I’m a solution architect
 - 👀 I’m interested in integration projects 
-- 🌱 I’m currently learning GCP
-- 💞️ I’m looking to collaborate on RxJava 
+- 🌱 I’m currently working on GCP most of the time. 
 - 📫 you can reach me on eng_mo_hany@hotmail.com
 
 <!---
